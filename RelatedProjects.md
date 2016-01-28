@@ -10,4 +10,4 @@
 
 * [SPLITREAD](http://splitread.sourceforge.net/): Detection of structural variants and indels from genome and exome sequencing data 
 
-* [VariationHunter](http://variationhunter.sourceforge.net/Home)VariationHunter: Structural variation calling algorithm using read pairmapping information including suboptimal alignments.
+* [VariationHunter](http://variationhunter.sourceforge.net/Home): Structural variation calling algorithm using read pairmapping information including suboptimal alignments.
