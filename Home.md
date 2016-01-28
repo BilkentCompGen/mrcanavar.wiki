@@ -1,4 +1,4 @@
 Welcome to the mrcanavar wiki!
 
-# [mrCaNaVaR Publications] (Publications)
-# mrCaNaVaR Releases
+## [mrCaNaVaR Publications] (Publications)
+## mrCaNaVaR Releases
